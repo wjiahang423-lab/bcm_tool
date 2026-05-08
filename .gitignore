@@ -1,0 +1,8 @@
+/.idea
+/bcm_tools.spec
+/build
+/dist
+/_build.bat
+/_build2.bat
+/_build_log.txt
+/_check_env.py
